@@ -1,0 +1,25 @@
+.dashboard {
+  padding: 2rem;
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.stat {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  text-align: center;
+  flex: 1;
+}
+
+.stat h3 {
+  margin: 0 0 0.5rem 0;
+}
+
+.stat p {
+  font-size: 2rem;
+  margin: 0;
+}
